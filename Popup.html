@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TabGrouper</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo">🧩 TabGrouper</div>
+    <div class="subtitle">Auto-group your chaos</div>
+  </div>
+
+  <div class="stats" id="stats">
+    <span id="tabCount">0 tabs</span> • <span id="groupCount">0 groups</span>
+  </div>
+
+  <div class="section">
+    <div class="section-title">⚡ Quick Actions</div>
+    <button id="btnGroupDomain" class="btn btn-primary">
+      <span class="btn-icon">🌐</span>
+      Group by Domain
+    </button>
+    <button id="btnUngroupAll" class="btn btn-secondary">
+      <span class="btn-icon">🔄</span>
+      Ungroup All
+    </button>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔍 Group by Keyword</div>
+    <div class="input-row">
+      <input type="text" id="keywordInput" placeholder="e.g. 'github', 'docs', 'youtube'">
+      <button id="btnGroupKeyword" class="btn btn-accent">Group</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💾 Snapshots</div>
+    <div class="input-row">
+      <input type="text" id="snapshotName" placeholder="Snapshot name...">
+      <button id="btnSaveSnapshot" class="btn btn-success">Save</button>
+    </div>
+    <div id="snapshotList" class="snapshot-list"></div>
+  </div>
+
+  <div class="footer">
+    <span id="statusMsg">Ready</span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
